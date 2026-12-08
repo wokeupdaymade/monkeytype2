@@ -425,8 +425,8 @@ importers:
         specifier: 1.2.0
         version: 1.2.0
       '@fortawesome/fontawesome-free':
-        specifier: 5.15.4
-        version: 5.15.4
+        specifier: 7.3.1
+        version: 7.3.1
       '@monkeytype/oxlint-config':
         specifier: workspace:*
         version: link:../packages/oxlint-config
@@ -513,7 +513,7 @@ importers:
         version: 13.15.1(encoding@0.1.13)(supports-color@10.2.2)
       fontawesome-subset:
         specifier: 4.6.0
-        version: 4.6.0(@fortawesome/fontawesome-free@5.15.4)
+        version: 4.6.0(@fortawesome/fontawesome-free@7.3.1)
       happy-dom:
         specifier: 20.8.9
         version: 20.8.9
@@ -2415,8 +2415,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fortawesome/fontawesome-free@5.15.4':
-    resolution: {integrity: sha512-eYm8vijH/hpzr/6/1CJ/V/Eb1xQFW2nnUKArb3z+yUWv7HTwj6M7SP957oMjfZjAHU6qpoNc2wQvIxBLWYa/Jg==}
+  '@fortawesome/fontawesome-free@7.3.1':
+    resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
     engines: {node: '>=6'}
 
   '@google-cloud/cloud-sql-connector@1.3.3':
@@ -4071,6 +4071,7 @@ packages:
   '@sentry/cli@2.58.5':
     resolution: {integrity: sha512-tavJ7yGUZV+z3Ct2/ZB6mg339i08sAk6HDkgqmSRuQEu2iLS5sl9HIvuXfM6xjv8fwlgFOSy++WNABNAcGHUbg==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/core@10.44.0':
@@ -14027,7 +14028,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fortawesome/fontawesome-free@5.15.4': {}
+  '@fortawesome/fontawesome-free@7.3.1': {}
 
   '@google-cloud/cloud-sql-connector@1.3.3(encoding@0.1.13)(supports-color@10.2.2)':
     dependencies:
@@ -19425,14 +19426,14 @@ snapshots:
     optionalDependencies:
       debug: 4.3.6(supports-color@5.5.0)
 
-  fontawesome-subset@4.6.0(@fortawesome/fontawesome-free@5.15.4):
+  fontawesome-subset@4.6.0(@fortawesome/fontawesome-free@7.3.1):
     dependencies:
       lodash: 4.18.1
       mkdirp: 2.1.6
       subset-font: 2.3.0
       yaml: 2.8.3
     optionalDependencies:
-      '@fortawesome/fontawesome-free': 5.15.4
+      '@fortawesome/fontawesome-free': 7.3.1
 
   fontverter@2.0.0:
     dependencies:
